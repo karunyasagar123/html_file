@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media query</title>
+
+    <style>
+        .wrapper {overflow: auto;}
+
+        #main {margin-left: 4px;}
+
+        #leftsidebar{
+            float: none;
+            width: auto;
+        }
+
+        #menulist {
+            margin: 0;
+            padding: 0;
+        }
+
+        .menuitem {
+            background: rgb(205, 157, 85);
+            border: 1 px solid burlywood;
+            border-radius: 4px;
+            list-style-type: none;
+            margin: 4px;
+            padding: 2px;
+        }
+
+        @media screen and (min-width:480px) {
+            #leftsidebar {width: 200px; float: left;}
+            
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrapper">
+        <div id="leftsidebar">
+            <ul id="menulist"></ul>
+            <li class="menuitem">Menu-item 1</li>
+            <li class="menuitem">Menu-item 2</li>
+            <li class="menuitem">Menu-item 3</li>
+            <li class="menuitem">Menu-item 4</li>
+            <li class="menuitem">Menu-item 5</li>
+        </div>
+    </div>
+
+    <div id="main">
+        <h1>Resize the browser window to see the effect</h1>
+        <p>This example shows a menu that will float to the left of the page if the viewport is 480 pixels wide or wider.</p>
+    </div>
+    
+</body>
+</html>

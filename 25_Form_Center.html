@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Center</title>
+    <style>
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            background: white;
+            font-family: Arial, Helvetica, sans-serif;
+            align-items: center;
+        }
+
+        .loginbox {
+            background: rgb(252, 251, 249);
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgb(19, 19, 19);
+            width: 300px;
+            text-align: center;
+        }
+
+        .loginbox h2 {
+            margin-bottom: 20px;
+            color: rgb(7, 5, 5);
+        }
+
+        .loginbox input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid rgb(196, 186, 186);
+            border-radius: 5px;
+        }
+
+        .loginbox button {
+            width: 80%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: rgb(58, 58, 225);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .loginbox button:hover{
+            background: rgb(255, 0, 81);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="loginbox">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    
+</body>
+</html>

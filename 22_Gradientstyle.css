@@ -1,0 +1,6 @@
+.bg{
+    width: 500px;
+    height: 500px;
+   background: #1690ab;
+background: radial-gradient(circle, rgba(22, 144, 171, 1) 37%, rgba(196, 39, 71, 1) 77%);
+}
